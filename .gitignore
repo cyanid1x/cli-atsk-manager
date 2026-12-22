@@ -1,0 +1,15 @@
+# Compiled binaries
+*.exe
+*.dll
+*.so
+*.dylib
+daily-tasks
+
+# Test binary and coverage
+*.test
+*.out
+
+# Temporary files
+*.tmp
+.tmpcfg/
+.t/
